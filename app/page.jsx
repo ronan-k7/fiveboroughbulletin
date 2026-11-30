@@ -92,7 +92,18 @@ export default function HomePage() {
   //
   // Business is reserved the same way (5 newest: 1 featured + 4 grid), so a fresh
   // business story always lands in the Business section -- never in the top block.
-  const businessPicks = newestIn("business", 5, new Set());
+  //
+  // Fixed feature: a story flagged  "homeSection": "business-feature"  in its JSON
+  // (any category) is PINNED into the large featured slot of this section (headline +
+  // excerpt + photo on the left, the circled block in the design). It stays there no
+  // matter how many new articles are published -- new business stories fill the grid
+  // below it instead. Remove the flag to hand the slot back to the newest business
+  // story. If several stories carry the flag, the newest one wins.
+  const businessFeaturePinned =
+    getAllArticlesFlat()
+      .filter((a) => a.homeSection === "business-feature" && !a.hideFromHome)
+      .map((a) => withRelations(a, a.category))[0] || null;
+  const businessPicks = newestIn("business", businessFeaturePinned ? 4 : 5, businessFeaturePinned ? new Set([keyOf(businessFeaturePinned)]) : new Set());
   //
   // Finance: a story flagged  "homeSection": "finance"  in its JSON is reserved
   // for the Finance strip below (it never appears in the top block or the
@@ -112,6 +123,7 @@ export default function HomePage() {
       ...technologyPicks,
       ...sportsPicks,
       ...businessPicks,
+      ...(businessFeaturePinned ? [businessFeaturePinned] : []),
       ...financeFlagged,
     ].map(keyOf)
   );
@@ -135,12 +147,13 @@ export default function HomePage() {
   markShown(technologyPicks);
   markShown(sportsPicks);
   markShown(businessPicks);
+  if (businessFeaturePinned) markShown([businessFeaturePinned]);
 
   // Business: 1 featured story + a grid of the next ones. The featured story is
   // NOT repeated in the grid. If business runs short, the empty grid slots are
   // filled with a story from the category shown least on the page (a category
   // with nothing on the page yet comes first) -- never with a repeat.
-  const featuredBusiness = businessPicks[0];
+  const featuredBusiness = businessFeaturePinned || businessPicks[0];
   let financePicks = getArticlesByCategory("finance")
     .map((a) => withRelations(a, "finance"))
     .filter((a) => !a.hideFromHome && (financeFlaggedKeys.has(keyOf(a)) || !used.has(keyOf(a))))
@@ -148,7 +161,7 @@ export default function HomePage() {
   financePicks.forEach((a) => used.add(keyOf(a)));
   markShown(financePicks);
 
-  const businessGrid = businessPicks.slice(1, 5);
+  const businessGrid = businessFeaturePinned ? businessPicks.slice(0, 4) : businessPicks.slice(1, 5);
   if (businessGrid.length < 3) businessGrid.push(...freshPicks(3 - businessGrid.length, used, shown));
   if (financePicks.length < 3) financePicks = [...financePicks, ...freshPicks(3 - financePicks.length, used, shown)];
 
@@ -179,22 +192,22 @@ export default function HomePage() {
           grid below, sticky "Latest" widget fills the right column for
           the full height of the section. */}
       <section className="mt-10 border-t-2 border-ink pt-6">
-        <h2 className="font-sans text-sm font-bold uppercase tracking-wide text-brand-teal">Business</h2>
+        <h2 className="font-sans text-sm font-bold uppercase tracking-wide text-brand-teal">Investigation</h2>
         <div className="mt-4 grid grid-cols-1 gap-8 lg:grid-cols-[1fr_360px]">
           <div>
             {featuredBusiness && (
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:items-start">
                 <div>
                   <h3 className="font-serif text-2xl font-bold leading-tight text-ink">
-                    <a href={`/business/${featuredBusiness.slug}`} className="hover:underline decoration-2 underline-offset-2">
+                    <a href={`/${featuredBusiness.category}/${featuredBusiness.slug}`} className="hover:underline decoration-2 underline-offset-2">
                       <span className="text-brand-teal">{featuredBusiness.categoryInfo?.label}{featuredBusiness.categoryInfo?.label?.endsWith(".") ? " " : ". "}</span>
                       {featuredBusiness.title}
                     </a>
                   </h3>
                   <p className="mt-3 text-[15px] leading-relaxed text-ink-soft">{featuredBusiness.excerpt}</p>
                 </div>
-                <a href={`/business/${featuredBusiness.slug}`} className="block">
-                  <ImagePlaceholder className="aspect-[4/3] w-full" src={featuredBusiness.image} />
+                <a href={`/${featuredBusiness.category}/${featuredBusiness.slug}`} className="block">
+                  <ImagePlaceholder className="aspect-[4/3] w-full" src={featuredBusiness.image} position={featuredBusiness.imagePosition} alt={featuredBusiness.imageAlt || featuredBusiness.title} />
                 </a>
               </div>
             )}

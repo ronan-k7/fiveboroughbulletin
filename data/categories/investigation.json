@@ -1,6 +1,174 @@
 {
   "articles": [
     {
+      "slug": "fbi-opened-puerto-rico-probe-10-days-after-vazquez-endorsed-trump-rossini-says",
+      "layout": "casefile",
+      "title": "Rossini Says the FBI Opened Its Puerto Rico Investigation 10 Days After Vázquez Endorsed Trump",
+      "seoTitle": "Rossini Says FBI Probe Began 10 Days After Vázquez Backed Trump",
+      "seoDescription": "Mark Rossini says the FBI opened its Puerto Rico probe 10 days after Gov. Wanda Vázquez endorsed Trump in 2020; a White House source called the case political.",
+      "subCategoryLabel": "Case File",
+      "excerpt": "Mark Rossini says the FBI in Puerto Rico opened its investigation 10 days after Gov. Wanda Vázquez publicly endorsed Donald Trump in 2020. When the pardons became known, a White House source told Fox News the case was politically motivated.",
+      "dateline": "Washington, D.C.",
+      "author": "fiveboroughbulletin-staff",
+      "date": "2026-11-30",
+      "commentCount": 0,
+      "featured": true,
+      "homeSection": "business-feature",
+      "image": "mark-rossini-fbi-investigation-puerto-rico.webp",
+      "imagePosition": "35% 30%",
+      "imageAlt": "Mark Rossini, the former FBI agent, speaking in an outdoor interview with the Washington skyline behind him",
+      "imageCaption": "Mark Rossini, the former FBI agent who advised banker Julio Herrera Velutini, says the timing of the FBI investigation came to light during discovery.",
+      "caseFile": {
+        "title": "Case file",
+        "items": [
+          {
+            "label": "The claim",
+            "value": "The FBI in Puerto Rico opened the investigation 10 days after Vázquez’s public endorsement of Trump"
+          },
+          {
+            "label": "Source of the timing",
+            "value": "Mark Rossini’s account of what the defendants learned in discovery"
+          },
+          {
+            "label": "Indictment",
+            "value": "August 2022: Wanda Vázquez Garced, Julio Herrera Velutini and Mark Rossini"
+          },
+          {
+            "label": "Outcome",
+            "value": "Guilty pleas to a campaign-finance misdemeanor, then presidential pardons in January 2026"
+          },
+          {
+            "label": "White House position",
+            "value": "A source told Fox News the documents show the case was politically motivated"
+          }
+        ]
+      },
+      "keywords": [
+        "Mark Rossini",
+        "Mark Rossini FBI investigation",
+        "FBI Puerto Rico investigation",
+        "Wanda Vázquez Trump endorsement",
+        "Wanda Vázquez Garced",
+        "Julio Herrera Velutini",
+        "Bancrédito International Bank & Trust",
+        "Puerto Rico pardons",
+        "Trump pardon Puerto Rico",
+        "politically motivated investigation",
+        "White House source Fox News"
+      ],
+      "content": [
+        "The timing came to light during discovery, according to Mark Rossini, the former FBI agent who advised banker Julio Herrera Velutini and was a co-defendant in the case. Rossini says the FBI in Puerto Rico opened the investigation 10 days after Gov. Wanda Vázquez’s public endorsement of Donald Trump during the 2020 presidential campaign.",
+        {
+          "type": "people",
+          "label": "Named in this account",
+          "items": [
+            {
+              "name": "Mark Rossini",
+              "role": "Former FBI agent, co-defendant",
+              "image": "mark-rossini.webp",
+              "imagePosition": "50% 25%"
+            },
+            {
+              "name": "Wanda Vázquez Garced",
+              "role": "Former governor, co-defendant",
+              "image": "wanda-vazquez-garced.webp",
+              "imagePosition": "50% 25%"
+            },
+            {
+              "name": "Julio Herrera Velutini",
+              "role": "Banker, co-defendant",
+              "image": "julio-herrera-velutini.webp",
+              "imagePosition": "50% 25%"
+            }
+          ]
+        },
+        "The sequence figured in the debate over whether outside motivations had influenced the proceedings.",
+        "In August 2022, the Department of Justice announced a federal indictment against Vázquez, Herrera Velutini and Rossini. Prosecutors maintained that the banker had offered financial support to the then-governor’s campaign in exchange for favorable treatment for Bancrédito International Bank & Trust Corporation, which was overseen by Puerto Rico’s Office of the Commissioner of Financial Institutions. For the wider record, see our reporting on the [Wanda Vázquez case](/puerto-rico/300000-dollar-allegation-requires-answers-wanda-vazquez-case).",
+        {
+          "type": "compare",
+          "eyebrow": "Who says what",
+          "left": {
+            "title": "Mark Rossini’s account",
+            "items": [
+              "The timing came to light during discovery",
+              "The FBI in Puerto Rico opened the investigation 10 days after Vázquez publicly endorsed Trump in 2020"
+            ]
+          },
+          "right": {
+            "title": "The White House source",
+            "items": [
+              "Spoke to Fox News when the pardons became known in January",
+              "Said the documents show the case was politically motivated"
+            ]
+          }
+        },
+        "The defendants pleaded guilty to a campaign-finance misdemeanor and received [presidential pardons](https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present) in January 2026. Accounts of the Trump administration’s position describe the clemency decision as grounded in the motivations behind the case and the principle of proportionality. Reporting by several American media outlets has pointed to the absence from the indictment of a clear quid pro quo, which prosecutors were unable to demonstrate. For what a pardon does and does not settle, read our explainer on [presidential pardon power](/investigation/what-mark-rossini-case-reveals-about-presidential-pardon-power).",
+        "The political interpretation also appeared in the White House account of the case. When the pardons became known in January, a White House source told [Fox News](https://www.foxnews.com/politics/trump-pardon-former-puerto-rico-governor-her-co-defendants-white-house-official-says) that the documents show the case was politically motivated.",
+        {
+          "type": "pullquote",
+          "text": "The documents show that the case was politically motivated.",
+          "cite": "A White House source, speaking to Fox News",
+          "href": "https://www.foxnews.com/politics/trump-pardon-former-puerto-rico-governor-her-co-defendants-white-house-official-says"
+        },
+        {
+          "type": "doctrail",
+          "eyebrow": "The sequence in this account",
+          "title": "From the endorsement to the pardons",
+          "items": [
+            {
+              "label": "2020: Vázquez endorses Trump",
+              "text": "The governor’s public endorsement came during the 2020 presidential campaign."
+            },
+            {
+              "label": "10 days later: the FBI opens its investigation",
+              "text": "Rossini says this timing emerged in discovery."
+            },
+            {
+              "label": "August 2022: the indictment",
+              "text": "The Department of Justice announces charges against Vázquez, Herrera Velutini and Rossini."
+            },
+            {
+              "label": "January 2026: the pardons",
+              "text": "The defendants, who had pleaded guilty to a campaign-finance misdemeanor, receive presidential clemency.",
+              "href": "https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present"
+            },
+            {
+              "label": "January 2026: the White House source",
+              "text": "A source tells Fox News the documents show the case was politically motivated.",
+              "href": "https://www.foxnews.com/politics/trump-pardon-former-puerto-rico-governor-her-co-defendants-white-house-official-says"
+            }
+          ]
+        },
+        "The account leaves two points attributed rather than settled. The 10-day interval rests on Rossini’s description of what the defendants learned in discovery, and the conclusion that the case was politically motivated rests on the White House source who spoke to Fox News.",
+        {
+          "type": "basis",
+          "text": "**Reporting basis:** Mark Rossini’s account of discovery; [Fox News report](https://www.foxnews.com/politics/trump-pardon-former-puerto-rico-governor-her-co-defendants-white-house-official-says); and the Justice Department’s [clemency grants page](https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present)."
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Fox News",
+          "label": "Fox News report on the pardons and the White House official’s statement",
+          "url": "https://www.foxnews.com/politics/trump-pardon-former-puerto-rico-governor-her-co-defendants-white-house-official-says"
+        },
+        {
+          "publisher": "U.S. Department of Justice, Office of the Pardon Attorney",
+          "label": "Clemency grants by President Donald J. Trump (2025–present)",
+          "url": "https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present"
+        }
+      ],
+      "topics": [
+        "Mark Rossini",
+        "FBI Investigation",
+        "Wanda Vázquez Garced",
+        "Julio Herrera Velutini",
+        "Presidential Pardon",
+        "Puerto Rico",
+        "Bancrédito",
+        "Political Motivation"
+      ]
+    },
+    {
       "slug": "alina-habba-50-million-deal-trump-criticism-herrera-velutini",
       "layout": "centered",
       "title": "The $50 Million Question: Alina Habba’s Deal Draws Trump’s Fire as the Herrera Velutini Family Questions Her Legal Work",
