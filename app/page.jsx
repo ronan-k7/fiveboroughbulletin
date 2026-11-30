@@ -251,5 +251,6 @@ export default function HomePage() {
         <AdBanner />
       </div>
     </div>
+    
   );
 }
