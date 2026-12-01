@@ -6,6 +6,7 @@ import RelatedPicks from "@/components/RelatedPicks";
 import CenteredArticle from "@/components/CenteredArticle";
 import ProfileArticle from "@/components/ProfileArticle";
 import CaseFileArticle from "@/components/CaseFileArticle";
+import PoliticsAnalysisArticle from "@/components/PoliticsAnalysisArticle";
 import RichText from "@/components/RichText";
 import {
   getAllArticlesFlat,
@@ -72,6 +73,14 @@ export default async function ArticlePage({ params }) {
       )}
     />
   );
+  if (article.layout === "politics-analysis") {
+    return (
+      <>
+        {structuredData}
+        <PoliticsAnalysisArticle article={article} keepReading={getLatestArticles(3, { category: categorySlug, slug })} />
+      </>
+    );
+  }
   // "layout": "profile" -> long-form profile page (components/ProfileArticle.jsx).
   if (article.layout === "profile") {
     return (

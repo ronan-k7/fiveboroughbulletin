@@ -34,7 +34,7 @@ export const metadata = buildPageMetadata({
 /** Newest-first articles of one category, minus anything already shown higher up the page. */
 function newestIn(categorySlug, count, usedKeys) {
   return getArticlesByCategory(categorySlug)
-    .filter((a) => !usedKeys.has(`${categorySlug}/${a.slug}`) && !a.hideFromHome)
+    .filter((a) => !usedKeys.has(`${categorySlug}/${a.slug}`) && !a.hideFromHome && a.homeSection !== "business-feature")
     .slice(0, count)
     .map((a) => withRelations(a, categorySlug));
 }
@@ -62,7 +62,6 @@ function freshPicks(count, usedKeys, shown) {
 }
 
 export default function HomePage() {
-  const sidebar = getSidebarResolved({ home: true });
 
   // Everything on this page is picked by date (newest first, then time) --
   // nothing is hand-picked. A new article added to any data/categories/*.json
@@ -103,6 +102,7 @@ export default function HomePage() {
     getAllArticlesFlat()
       .filter((a) => a.homeSection === "business-feature" && !a.hideFromHome)
       .map((a) => withRelations(a, a.category))[0] || null;
+  const sidebar = getSidebarResolved({ home: true, exclude: businessFeaturePinned ? { category: businessFeaturePinned.category, slug: businessFeaturePinned.slug } : null });
   const businessPicks = newestIn("business", businessFeaturePinned ? 4 : 5, businessFeaturePinned ? new Set([keyOf(businessFeaturePinned)]) : new Set());
   //
   // Finance: a story flagged  "homeSection": "finance"  in its JSON is reserved
@@ -192,7 +192,7 @@ export default function HomePage() {
           grid below, sticky "Latest" widget fills the right column for
           the full height of the section. */}
       <section className="mt-10 border-t-2 border-ink pt-6">
-        <h2 className="font-sans text-sm font-bold uppercase tracking-wide text-brand-teal">Investigation</h2>
+        <h2 className="font-sans text-sm font-bold uppercase tracking-wide text-brand-teal">{businessFeaturePinned?.categoryInfo?.label || "Business"}</h2>
         <div className="mt-4 grid grid-cols-1 gap-8 lg:grid-cols-[1fr_360px]">
           <div>
             {featuredBusiness && (
@@ -207,7 +207,7 @@ export default function HomePage() {
                   <p className="mt-3 text-[15px] leading-relaxed text-ink-soft">{featuredBusiness.excerpt}</p>
                 </div>
                 <a href={`/${featuredBusiness.category}/${featuredBusiness.slug}`} className="block">
-                  <ImagePlaceholder className="aspect-[4/3] w-full" src={featuredBusiness.image} position={featuredBusiness.imagePosition} alt={featuredBusiness.imageAlt || featuredBusiness.title} />
+                  <ImagePlaceholder className={featuredBusiness.layout === "politics-analysis" ? "aspect-[2/1] w-full" : "aspect-[4/3] w-full"} src={featuredBusiness.image} position={featuredBusiness.imagePosition} alt={featuredBusiness.imageAlt || featuredBusiness.title} />
                 </a>
               </div>
             )}
