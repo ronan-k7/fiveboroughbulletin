@@ -1,6 +1,82 @@
 {
   "articles": [
       {
+        "slug": "bitcoin-plunges-to-two-year-low-after-nsa-encryption-warning-cybersecurity-stocks-surge",
+        "title": "Bitcoin plunges to a two-year low after NSA encryption warning as cybersecurity stocks surge and Wall Street ends mixed",
+        "subCategoryLabel": "Crypto",
+        "excerpt": "Bitcoin fell more than 10 percent to around $51,000 after the NSA and major tech companies urged a faster shift to quantum-resistant encryption, while cybersecurity shares hit records and the S&P 500 and Nasdaq edged higher ahead of Friday's jobs report.",
+        "author": "fiveboroughbulletin-staff",
+        "date": "2026-12-04",
+        "time": "06:45 ET",
+        "commentCount": 0,
+        "homeSection": "finance",
+        "featured": true,
+        "image": "bitcoin-plunges-to-two-year-low-after-nsa-encryption-warning-cybersecurity-stocks-surge.webp",
+        "imageCaption": "A physical bitcoin token set against a falling price chart, as bitcoin dropped to its lowest level in roughly two years on Thursday",
+        "imageAlt": "A gold bitcoin token resting in front of a screen showing a red, falling price chart as bitcoin sank to a two-year low after the NSA's encryption warning",
+        "keywords": [
+          "Bitcoin two-year low",
+          "NSA encryption warning",
+          "post-quantum cryptography",
+          "cybersecurity stocks",
+          "Strategy Coinbase shares",
+          "Cloudflare Palo Alto Networks record",
+          "Fed December rate hike",
+          "November jobs report",
+          "Wall Street"
+        ],
+        "content": [
+          "Bitcoin sank to its lowest level in roughly two years on Thursday after the National Security Agency and several of the biggest U.S. technology companies urged a faster move to stronger encryption, reviving fears that advances in artificial intelligence could one day threaten the cryptography that protects digital assets. The [Associated Press](https://www.ksl.com/article/51649554/bitcoin-falls-sharply-while-us-stocks-swing-in-the-wake-of-nvidias-moves) reported that bitcoin fell nearly to $51,000 before pulling back above $53,000, down from more than $59,000 on Wednesday afternoon and from roughly $97,000 early this year. [Yahoo Finance](https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html) measured the decline at more than 11 percent between 5 p.m. ET Wednesday and 4 p.m. ET Thursday, putting bitcoin on track for its biggest one-day drop since Feb. 5 and leaving it nearly $1.5 trillion below its record high.",
+          "The trigger was a pair of announcements on Wednesday. The NSA told owners, operators and vendors of national security systems to immediately accelerate their transition to post-quantum cryptography, saying that leading AI companies had disclosed recent discoveries affecting the security of some cryptographic systems now in use, [CSO Online](https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html) reported. The agency named neither the companies nor the algorithms involved. A joint statement from the NSA, the Office of the National Cyber Director and the Cybersecurity and Infrastructure Security Agency struck a calmer tone, saying the advances do not present an immediate and widespread threat, according to the AP. Late Wednesday, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they strongly support the guidance, Yahoo Finance said.",
+          "Bitcoin's exposure is structural. Each coin is controlled by a secret digital key protected by math that is easy to run forward and practically impossible to run backward, Yahoo Finance explained, and a sufficiently powerful quantum computer, a machine that is still experimental, could one day reverse it. A bank can swap out its encryption with a software update, but bitcoin cannot move that quickly: users would have to agree on a network-wide upgrade, and every holder would then have to move coins to new, safer addresses, a process that could take years. The worry had been building since Monday night, when Anthropic said its AI had found a theoretical way to attack newer quantum-proof encryption, an attack that itself would require a quantum computer, and said the finding has no practical consequences for today's systems. Bitcoin rose on Tuesday, Yahoo Finance noted, before Wednesday's warnings reversed it.",
+          "The shock spread quickly to stocks tied to crypto. Strategy, the largest corporate holder of bitcoin, fell about 15 percent for its worst day since Feb. 5 and its lowest close since February 2024, Yahoo Finance reported, while Coinbase dropped nearly 10 percent and Robinhood slipped about 3 percent. Cybersecurity and quantum-computing shares moved the other way. Cloudflare rose 13 percent to a record close and Palo Alto Networks gained 14 percent to its own record, while CrowdStrike, Zscaler, Fortinet, Okta and F5 climbed between 10 and 18 percent and IBM, which builds quantum computers, rose nearly 9 percent. Yahoo Finance pointed out that Cloudflare's chief executive, Matthew Prince, who urged the public to take the warning seriously, runs a company that earns its money from security. Much of the rest of the software sector slipped, with Salesforce and Snowflake each down about 5 percent.",
+          "The broader market ended close to flat after an early slide. The S&P 500 rose 0.06 percent to 7,405.98 after dropping as much as 0.8 percent in the morning, the Nasdaq Composite gained 0.34 percent to 24,773.02, and the Dow Jones Industrial Average fell 0.20 percent to 51,156.87, according to Yahoo Finance market data. Investors were also following the Senate testimony of Nvidia chief executive Jensen Huang, whom the chipmaker's board [reinstated last month](/finance/nvidia-reinstates-jensen-huang-wall-street-best-day-since-april-2025). The AP said Huang acknowledged that systems built with Nvidia's advanced chips may be in China but blamed a complicated supply chain, insisting the company never deliberately diverted the technology. Nvidia fell as much as 3.7 percent early before narrowing its loss, and [Reuters](https://finance.yahoo.com/markets/articles/asian-shares-rise-tech-rally-022321528.html) reported the shares ended about 0.8 percent lower. The AP also noted that Anthropic, which [went public last month](/finance/anthropic-prices-ipo-at-83-a-share-above-range-1-5-trillion-valuation-nasdaq-debut), rose about 6 percent at midday.",
+          "Interest rates stayed in focus. The AP reported that the 10-year Treasury yield ranged between 5.01 percent and 5.09 percent on Thursday, up from 5.07 percent late Wednesday, as stronger-than-expected economic data offset a drop in oil, with Brent crude down 1.5 percent to $93.87 a barrel. The [Labor Department](https://www.ksl.com/article/51649593/unemployment-claims-tumble-to-181000-as-layoffs-remain-scarce) said weekly jobless claims fell to 181,000, the lowest since May 1969, and a private survey showed service-sector activity growing faster than economists had forecast. Strong numbers give the Federal Reserve more room to keep raising rates to fight inflation. Reuters said futures imply that a quarter-point increase is essentially locked in at the central bank's Dec. 8-9 meeting, with about a 10 percent chance of a half-point move, and that markets have priced in roughly 90 basis points of tightening in total.",
+          "Friday's November jobs report is the next test. Economists surveyed by FactSet expect employers to have added 90,000 jobs and the unemployment rate to hold at 4.1 percent, the AP said, and Reuters cited National Australia Bank strategist Ray Attrill warning that any pickup in wage growth would sharpen the Fed's inflation worries. Reuters also reported that Asian shares whipsawed early Friday as doubts returned about the durability of the tech-led rebound, and that bitcoin extended its fall. Yahoo Finance's historical review found that Thursday was only the sixth day since 2014 on which bitcoin dropped 10 percent or more to its lowest price in at least a year. None of the five earlier cases marked the bottom, though bitcoin was higher a year later in all four old enough to measure, a small sample concentrated in past bear markets. Because the NSA has not said which systems are affected, traders are likely to keep reacting to each new disclosure."
+        ],
+        "relatedPicks": [
+          "nvidia-reinstates-jensen-huang-wall-street-best-day-since-april-2025",
+          "anthropic-prices-ipo-at-83-a-share-above-range-1-5-trillion-valuation-nasdaq-debut"
+        ],
+        "sources": [
+          {
+            "publisher": "Associated Press (via KSL.com)",
+            "label": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia's moves",
+            "url": "https://www.ksl.com/article/51649554/bitcoin-falls-sharply-while-us-stocks-swing-in-the-wake-of-nvidias-moves"
+          },
+          {
+            "publisher": "Associated Press (via KSL.com)",
+            "label": "Unemployment claims tumble to 181,000 as layoffs remain scarce",
+            "url": "https://www.ksl.com/article/51649593/unemployment-claims-tumble-to-181000-as-layoffs-remain-scarce"
+          },
+          {
+            "publisher": "Yahoo Finance",
+            "label": "Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
+            "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
+          },
+          {
+            "publisher": "Reuters (via Yahoo Finance)",
+            "label": "Stocks reverse gain on AI jitters, bitcoin extends fall on encryption fear",
+            "url": "https://finance.yahoo.com/markets/articles/asian-shares-rise-tech-rally-022321528.html"
+          },
+          {
+            "publisher": "CSO Online",
+            "label": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
+            "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
+          },
+          {
+            "publisher": "National Security Agency",
+            "label": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+            "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+          },
+          {
+            "publisher": "Yahoo Finance (via AFP)",
+            "label": "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html"
+          }
+        ]
+      },
+      {
         "slug": "nvidia-reinstates-jensen-huang-wall-street-best-day-since-april-2025",
         "title": "Wall Street posts its best day since April 2025 as Nvidia reinstates Jensen Huang, recouping over half of last week's rout",
         "subCategoryLabel": "Markets",
