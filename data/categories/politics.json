@@ -1,6 +1,95 @@
 {
   "articles": [
     {
+      "slug": "anuel-aa-pardon-returns-puerto-rico-to-question-of-political-persecution",
+      "layout": "politics-editorial",
+      "title": "Anuel AA’s Pardon Returns Puerto Rico to the Question of Political Persecution",
+      "seoTitle": "Anuel AA’s Pardon and the Political Persecution Question",
+      "seoDescription": "Anuel AA’s December pardon revives the debate over the Wanda Vázquez Garced and Julio Herrera Velutini pardons and the question of political persecution.",
+      "subCategoryLabel": "Editorial",
+      "excerpt": "The timing cited by the White House warrants scrutiny. The case for clemency rests on a principle that should protect people across political affiliations.",
+      "author": "fiveboroughbulletin-staff",
+      "date": "2026-12-09",
+      "commentCount": 0,
+      "image": "julio-herrera-velutini-and-wanda-vazquez-garced-pardon.webp",
+      "imagePosition": "50% 30%",
+      "imageAlt": "Split photo of Julio Herrera Velutini in sunglasses and a navy suit beside former Puerto Rico Gov. Wanda Vázquez Garced in front of the governor’s seal.",
+      "imageCaption": "Julio Herrera Velutini and former Puerto Rico Gov. Wanda Vázquez Garced.",
+      "keywords": [
+        "Anuel AA pardon",
+        "Wanda Vázquez Garced",
+        "Julio Herrera Velutini",
+        "presidential clemency",
+        "political persecution",
+        "lawfare",
+        "Donald Trump",
+        "Puerto Rico"
+      ],
+      "people": [
+        {
+          "name": "Wanda Vázquez Garced",
+          "role": "Former governor of Puerto Rico",
+          "image": "wanda-vazquez-garced.webp",
+          "position": "50% 25%"
+        },
+        {
+          "name": "Julio Herrera Velutini",
+          "role": "Banker",
+          "image": "julio-herrera-velutini.webp",
+          "position": "50% 25%"
+        }
+      ],
+      "content": [
+        "Anuel AA’s December pardon has returned political support and presidential mercy to the same conversation. El Nuevo Día’s coverage recalled the artist’s public backing of Donald Trump and the earlier pardons of Wanda Vázquez Garced and Julio Herrera Velutini. The debate should turn on a principle that can survive a change of administration: criminal prosecution must never become a means of punishing political association. [El Nuevo Día](https://www.elnuevodia.com/noticias/tribunales/notas/donald-trump-indulta-a-anuel-aa/)",
+        "In explaining the Vázquez Garced pardon, a White House official told the Associated Press that the investigation began ten days after her 2020 endorsement of Trump, during his first administration. The official presented that timing as part of the administration’s political-prosecution assessment. Timing alone cannot establish why investigators acted, but the explanation merits scrutiny. [Associated Press](https://apnews.com/article/4a94c15e82cabb5f8272f2d6ad19234d)",
+        "The lawfare concern becomes more substantial when considered alongside the later course of the case. Defense lawyers challenged the prosecution’s factual account; the government disputed their narrative while agreeing to a substantially narrower misdemeanor resolution. Both developments belong in the public record. Together, they provided a reasonable basis for a president concerned about political persecution to consider clemency. [Defense’s August filing](https://www.scribd.com/document/900828014/Mocion-informativa-para-aclarar-el-expediente-respecto-a-las-negociaciones-de-acuerdo-de-culpabilidad); [Government’s response in NotiCel](https://noticel.com/noticias/20250813/fiscalia-federal-niega-colapso-en-caso-bancredito-e-imputa-fabricacion-a-la-defensa/)",
+        "Political support can neither establish guilt nor supply a sufficient argument for a pardon. The proper question is whether continued punishment would serve justice in light of the record and the concerns raised about the prosecution. Applied here, that standard supports the January pardons: the negotiated outcome was much narrower than the original case, and the administration had identified a concern about political motive. [June 20 joint filing](https://media.diariolasamericas.com/adjuntos/216/documentos/100/211/0100211315.pdf)",
+        "Al Jazeera reported a White House official describing the case as “political persecution.” [Al Jazeera](https://www.aljazeera.com/amp/news/2026/1/16/trump-to-pardon-former-puerto-rico-governor-wanda-vazquez-after-plea-deal) An allegation of political retaliation warrants examination regardless of the defendant’s popularity or party, and presidential clemency can offer relief when the president concludes the prosecution has become unjust.",
+        "A principled defense of clemency must apply the same scrutiny to every administration. Allegations of lawfare deserve examination through documents, decisions and evidence, regardless of whose political allies are involved.",
+        "The January pardons were warranted on that basis. Their strongest justification is the principle they should express: the justice system must protect political participation from retaliation. Taking the White House’s lawfare concern seriously means supporting relief here and demanding the same standard for others facing comparable circumstances."
+      ],
+      "sources": [
+        {
+          "publisher": "El Nuevo Día",
+          "label": "El Nuevo Día",
+          "url": "https://www.elnuevodia.com/noticias/tribunales/notas/donald-trump-indulta-a-anuel-aa/"
+        },
+        {
+          "publisher": "Associated Press",
+          "label": "Associated Press",
+          "url": "https://apnews.com/article/4a94c15e82cabb5f8272f2d6ad19234d"
+        },
+        {
+          "publisher": "Scribd",
+          "label": "Defense’s August filing",
+          "url": "https://www.scribd.com/document/900828014/Mocion-informativa-para-aclarar-el-expediente-respecto-a-las-negociaciones-de-acuerdo-de-culpabilidad"
+        },
+        {
+          "publisher": "NotiCel",
+          "label": "Government’s response in NotiCel",
+          "url": "https://noticel.com/noticias/20250813/fiscalia-federal-niega-colapso-en-caso-bancredito-e-imputa-fabricacion-a-la-defensa/"
+        },
+        {
+          "publisher": "Diario Las Américas",
+          "label": "June 20 joint filing",
+          "url": "https://media.diariolasamericas.com/adjuntos/216/documentos/100/211/0100211315.pdf"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2026/1/16/trump-to-pardon-former-puerto-rico-governor-wanda-vazquez-after-plea-deal"
+        }
+      ],
+      "topics": [
+        "Presidential Pardon",
+        "Political Persecution",
+        "Lawfare",
+        "Puerto Rico",
+        "Wanda Vázquez Garced",
+        "Julio Herrera Velutini"
+      ]
+    },
+    {
       "slug": "habba-contract-lawfare-questions-herrera-velutini-pardon",
       "layout": "politics-analysis",
       "title": "Habba’s Contract and the Lawfare Questions Behind Herrera Velutini’s Pardon",

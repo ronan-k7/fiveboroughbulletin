@@ -7,6 +7,7 @@ import CenteredArticle from "@/components/CenteredArticle";
 import ProfileArticle from "@/components/ProfileArticle";
 import CaseFileArticle from "@/components/CaseFileArticle";
 import PoliticsAnalysisArticle from "@/components/PoliticsAnalysisArticle";
+import PoliticsEditorialArticle from "@/components/PoliticsEditorialArticle";
 import RichText from "@/components/RichText";
 import {
   getAllArticlesFlat,
@@ -73,6 +74,15 @@ export default async function ArticlePage({ params }) {
       )}
     />
   );
+  // "layout": "politics-editorial" -> editorial with inline source/internal links (components/PoliticsEditorialArticle.jsx).
+  if (article.layout === "politics-editorial") {
+    return (
+      <>
+        {structuredData}
+        <PoliticsEditorialArticle article={article} keepReading={getLatestArticles(3, { category: categorySlug, slug })} />
+      </>
+    );
+  }
   if (article.layout === "politics-analysis") {
     return (
       <>
