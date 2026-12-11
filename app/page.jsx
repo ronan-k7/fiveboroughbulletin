@@ -34,7 +34,7 @@ export const metadata = buildPageMetadata({
 /** Newest-first articles of one category, minus anything already shown higher up the page. */
 function newestIn(categorySlug, count, usedKeys) {
   return getArticlesByCategory(categorySlug)
-    .filter((a) => !usedKeys.has(`${categorySlug}/${a.slug}`) && !a.hideFromHome && a.homeSection !== "business-feature")
+    .filter((a) => !usedKeys.has(`${categorySlug}/${a.slug}`) && !a.hideFromHome && a.homeSection !== "business-feature" && a.homeSection !== "top-feature")
     .slice(0, count)
     .map((a) => withRelations(a, categorySlug));
 }
@@ -77,6 +77,11 @@ export default function HomePage() {
   // of this block (1 = centre story, 2 = first left text item, ...) instead of
   // wherever its date would put it. Everything else keeps its date order
   // around it. Remove "homePin" to return the article to normal ordering.
+  //
+  // A story flagged  "homeSection": "top-feature"  (normally together with "homePin": 1) is the
+  // exception to the category sections below: it is NOT counted into its category's band, so a
+  // fresh politics lead lands in the centre slot above while the Politics band keeps its own
+  // 3 stories. Remove "homeSection" / "homePin" later to hand it back to normal date ordering.
   //
   // Politics and Puerto Rico have their own section further down (3 newest
   // stories each). They are picked FIRST and kept out of the top block and the
