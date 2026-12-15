@@ -1,6 +1,77 @@
 {
   "articles": [
     {
+      "slug": "apple-indefinitely-delays-siri-recap-and-live-rewind-its-apple-watch-ai-listening-features-amid-a-privacy-backlash-and-a-state-review",
+      "title": "Apple indefinitely delays Siri Recap and Live Rewind, its Apple Watch AI listening features, amid a privacy backlash and a state review",
+      "subCategoryLabel": "Wearables",
+      "excerpt": "The two Audio Intelligence tools were due in Monday's watchOS 27.3 update but will stay in beta with no new date, after tests showed the watch capturing strangers' conversations and New Hampshire's Justice Department opened a review.",
+      "author": "fiveboroughbulletin-staff",
+      "date": "2026-12-15",
+      "time": "07:30 ET",
+      "featured": true,
+      "image": "apple-delays-siri-recap-live-rewind-apple-watch-privacy.webp",
+      "imageCaption": "Siri Recap and Live Rewind were built for the Apple Watch Series 12 and Ultra 4 and will stay in beta for now",
+      "imageAlt": "A smartwatch on a person's wrist at a busy cafe table, with blurred people talking in the background",
+      "keywords": [
+        "Apple Watch Siri Recap",
+        "Live Rewind delay",
+        "Apple Audio Intelligence",
+        "AI wearables privacy",
+        "New Hampshire Department of Justice Apple"
+      ],
+      "content": [
+        "Apple has put the most controversial features of its newest smartwatches on hold. On Monday, Dec. 14, the company said it is delaying the public release of Siri Recap and Live Rewind, two AI tools that listen to conversations through the watch, [9to5Mac reported](https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/). The pair was supposed to arrive in the watchOS 27.3 update that went out the same day, and Apple has not said when they will ship, [The Next Web reported](https://thenextweb.com/news/apple-delays-siri-recap-live-rewind-watch-ai), citing Bloomberg. Apple told 9to5Mac it will keep working to \"refine them and address feedback\" from customers and the broader community.",
+        "The features were the headline additions to the Apple Watch Series 12 and Ultra 4, which Apple introduced in September as part of a suite it calls Audio Intelligence. 9to5Mac said Apple had promised the tools in a software update later this year. Siri Recap builds high-level summaries of conversations through the day that the wearer can review in the Siri app, while Live Rewind shows a transcript of the previous 15 seconds when the wearer double-presses the Digital Crown. Both are opt-in, and [Engadget noted](https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/) that they depend on privacy tools built into the new S11 chip, which ties them to the latest models.",
+        "Apple has stressed that privacy was designed in. According to 9to5Mac, the audio is handled in a hardware-isolated part of the S11 chip called the Secure Exclave and is deleted right after processing. [404 Media reported](https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/) that neither Apple nor the wearer can reach the audio and that Apple says none of the data is used to train its AI models. [Axios noted](https://www.axios.com/2026/12/14/apple-watch-siri-ai-features) that Apple has pitched the tools as a more privacy-minded alternative to always-on recording devices because they do not create an audio recording.",
+        "Critics said those protections protect the wearer, not the people around them. Earlier this month, 404 Media tested the watch and found that it picked up conversations in a coffee shop that the reporter was not part of, including holiday plans and the city where one person's girlfriend's family lives. Siri Recap gives no visual or audible sign that it is running, 404 Media said, and the short chime that follows a Live Rewind request was often inaudible even to the person being spoken to. Engadget added that Siri Recap can mistake broadcast audio from a TV or a nearby phone for something worth summarizing, citing The Verge's hands-on testing.",
+        "The reporting drew the attention of state officials. In a separate story on Dec. 7, [404 Media reported](https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/) that the New Hampshire Department of Justice's Data Privacy Unit was actively reviewing the features and had been in contact with Apple. A department official said the office takes seriously technology that may capture or retain audio of people without their knowledge or consent. The Illinois attorney general's office encouraged affected residents to file a complaint. The legal question is real because recording-consent rules differ by state; California, for example, requires every party's agreement. Public Citizen's Ilana Beller told 404 Media she had flagged the features to roughly 80 state lawmakers and staffers at a recent gathering. Apple tells users to follow relevant laws and did not comment on whether the features are legal nationwide.",
+        "Apple's statement does not mention the state review or say what feedback prompted the change, and 404 Media said the company did not answer follow-up questions on that point. The features were also facing doubts about their value. Axios reported that Bloomberg's own test of an early version found the summaries rarely justified the privacy trade-offs and that other companies offer similar tools that work better.",
+        "The delay stings because the tools were meant to sell the new hardware. [Digital Trends noted](https://www.digitaltrends.com/wearables/apple-delays-siri-recap-and-live-rewind-after-reports-of-apple-wach-overhearing-a-little-too-much/) that Siri Recap and Live Rewind were among the most notable Audio Intelligence capabilities announced with the new watches, and The Next Web called them the main enhancements of the Series 12 and Ultra 4. It also placed the move within a wider backlash against AI wearables that record or analyze their surroundings, with smart glasses drawing particular scrutiny. Axios called the setback a sign of a growing challenge for big tech: making AI more useful in daily life without making it more invasive, a test other companies face as Meta announces its Muse Charm device and OpenAI's own hardware plans slip.",
+        "For now, Apple has bought time rather than settled the question. Both features remain in the developer and public betas, and the company said it looks forward to bringing them to more users soon. Older Apple Watch models are unaffected, since the tools require the S11 chip. The next visible steps are a new release date from Apple, if one comes, and whether New Hampshire's review or inquiries in other states go any further."
+      ],
+      "relatedPicks": [
+        "apple-posts-record-quarter-but-memory-costs-cloud-holiday-outlook-in-ternus-first-report",
+        "openai-launches-chatgpt-wallet-so-dots-ai-agents-can-pay-for-purchases-as-big-merchants-shut-agents-out"
+      ],
+      "sources": [
+        {
+          "publisher": "9to5Mac",
+          "label": "Apple delaying the launch of Siri Recap and Live Rewind for Apple Watch",
+          "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/"
+        },
+        {
+          "publisher": "404 Media",
+          "label": "Apple Delaying AI Listening Features on Apple Watch After Backlash",
+          "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/"
+        },
+        {
+          "publisher": "404 Media",
+          "label": "State Attorneys General Are Looking Into Apple Watch's Always Listening AI Features",
+          "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/"
+        },
+        {
+          "publisher": "Axios",
+          "label": "Apple is delaying its new AI listening features for Apple Watch over privacy concerns",
+          "url": "https://www.axios.com/2026/12/14/apple-watch-siri-ai-features"
+        },
+        {
+          "publisher": "Engadget",
+          "label": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
+          "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/"
+        },
+        {
+          "publisher": "The Next Web",
+          "label": "Apple delays Watch AI features that listen to conversations indefinitely",
+          "url": "https://thenextweb.com/news/apple-delays-siri-recap-live-rewind-watch-ai"
+        },
+        {
+          "publisher": "Digital Trends",
+          "label": "Apple delays Siri Recap and Live Rewind after reports of Apple Watch overhearing a little too much",
+          "url": "https://www.digitaltrends.com/wearables/apple-delays-siri-recap-and-live-rewind-after-reports-of-apple-wach-overhearing-a-little-too-much/"
+        }
+      ]
+    },
+    {
       "slug": "fcc-clears-spacex-to-put-up-to-1-million-starmind-data-center-satellites-in-orbit-though-launching-them-is-a-far-bigger-test",
       "title": "FCC clears SpaceX to put up to 1 million Starmind data center satellites in orbit, though launching them is a far bigger test",
       "subCategoryLabel": "Space Tech",
