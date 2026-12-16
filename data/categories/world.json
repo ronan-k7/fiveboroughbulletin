@@ -1,6 +1,77 @@
 {
   "articles": [
     {
+      "slug": "russia-ukraine-free-500-prisoners-each-largest-swap-of-the-war",
+      "title": "Russia and Ukraine free 500 prisoners each as largest swap of the war gets under way",
+      "subCategoryLabel": "Ukraine War",
+      "excerpt": "The first stage of a U.S.-brokered exchange brought 1,000 captives home through Belarus. Trump envoys Steve Witkoff and Jared Kushner arrived Wednesday for the second day of a deal meant to cover 3,404 prisoners.",
+      "author": "fiveboroughbulletin-staff",
+      "date": "2026-12-16",
+      "time": "05:00 ET",
+      "homePin": 3,
+      "featured": true,
+      "image": "russia-ukraine-free-500-prisoners-each-largest-swap-of-the-war.webp",
+      "imageCaption": "Ukrainian prisoners of war wrapped in national flags after returning home in a prisoner exchange with Russia",
+      "imageAlt": "Ukrainian prisoners of war wrapped in national flags after returning home in a prisoner exchange with Russia",
+      "keywords": [
+        "Russia Ukraine prisoner exchange",
+        "largest POW swap",
+        "Gomel Belarus prisoner swap",
+        "Witkoff Kushner Belarus",
+        "Zelenskyy prisoners of war",
+        "Russia Ukraine war December 2026"
+      ],
+      "content": [
+        "Russia and Ukraine each freed 500 prisoners of war on Tuesday in the first stage of what is expected to be the largest exchange of their nearly five-year war, the [Associated Press](https://www.wvia.org/news/2026-12-16/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side) reported. The handover took place in Belarus' Gomel region, which borders both countries. U.S. envoys Steve Witkoff and Jared Kushner arrived in Belarus on Wednesday for the second day of the operation, which they helped broker, according to [Reuters](https://www.yahoo.com/news/articles/us-envoys-arrive-belarus-second-085742366.html).",
+        "The full agreement covers 3,404 people, or 1,702 from each side, a figure announced by U.S. President Donald Trump after a Dec. 11 phone call with Russian President Vladimir Putin. The terms grew out of talks among Russian, Ukrainian and U.S. negotiators in Abu Dhabi in November.",
+        "Ukrainian President Volodymyr Zelenskyy said those returning included people who were seriously ill or severely wounded, some of them held since 2022. Ukraine's prisoner-of-war coordination headquarters said the youngest was 27 and the oldest 62, and that Tuesday's handover was the 78th exchange of the war and the largest single return so far, [CNN](https://krdo.com/news/national-world/cnn-world/2026/12/15/russia-and-ukraine-to-conduct-the-biggest-prisoner-swap-of-the-war/) reported.",
+        "Three planes carrying Ukrainians landed at the snow-covered Gomel airport before buses took them to the border, according to [Meduza](https://meduza.io/en/feature/2026/12/15/russia-and-ukraine-each-free-500-pows-in-first-stage-of-what-could-become-war-s-largest-prisoner-swap) and the Associated Press. Many of the freed men were handed Ukrainian flags to drape over their shoulders. Anatolii Ziornushko, 55, who spent more than two years in captivity with a leg wound, summed up the homecoming for the AP: \"Joy. What else can you feel?\" On the other side, Russia's Defense Ministry confirmed that 500 of its servicemen had come back.",
+        "The releases are not due to end this week. A U.S. official told CNN that Wednesday's stage would be followed by a further round of about 700 captives from each side before the holidays. Neither Moscow nor Kyiv has published a full breakdown of who is on the lists, and Russia's human rights commissioner, Yana Lantratova, said final numbers would be released only after the two-day operation, according to [CBS News](https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/).",
+        "The swap comes alongside a limited pause in the fighting. Russia and Ukraine have agreed to holiday ceasefires from Dec. 24 to 26, on New Year's Day and from Jan. 6 to 8, around the Orthodox Christmas, CBS News reported. Trump had described the exchange as a gift to families, and Zelenskyy said the episode showed that Washington can get results from Russia when it commits to doing so.",
+        "The goodwill has not reached the battlefield. A few hours after Tuesday's handover, Russia fired ballistic missiles at Kyiv. Ukrainian officials said Wednesday that the death toll had risen to seven, with 20 people wounded, four of them children, the [AP](https://www.wsls.com/news/world/2026/12/16/witkoff-and-kushner-expected-in-belarus-for-final-stage-of-major-russia-ukraine-prisoner-exchange/) reported. In Russia's Perm region, local officials said five people were hurt in a missile attack on an industrial site.",
+        "The diplomacy around the war is also strained. The first stage coincided with the G20 summit in Miami, where Putin spoke by video link and Zelenskyy was not invited. European leaders used the gathering to press Moscow to end the war, while Trump on Tuesday accused Zelenskyy of being unwilling to make peace, Reuters reported. Zelenskyy, for his part, has argued that only pressure on Russia, above all from the United States, will bring the fighting to a close.",
+        "Prisoner exchanges remain one of the few areas where the two governments still cooperate. More than 18,000 Russians and Ukrainians, both military personnel and civilians, had been returned from captivity since February 2022, Reuters reported, citing official figures from both sides. Neither country discloses how many prisoners of war are still being held.",
+        "Whether the exchange opens the way to anything larger is unclear. Moscow and Kyiv remain far apart on the central terms of a settlement, including territory, and U.S.-led efforts to end the war have yet to produce a breakthrough. For now, the measure of this week's deal is how many more people make it home before the holidays."
+      ],
+      "relatedPicks": [
+        "ukraine-says-strikes-collapsed-part-of-kerch-bridge-cutting-road-link-to-crimea",
+        "paraguay-ousted-president-pena-held-before-trial-ueno-bank-collapse"
+      ],
+      "sources": [
+        {
+          "publisher": "Associated Press (via WSLS)",
+          "label": "Witkoff and Kushner expected in Belarus for final stage of major Russia-Ukraine prisoner exchange",
+          "url": "https://www.wsls.com/news/world/2026/12/16/witkoff-and-kushner-expected-in-belarus-for-final-stage-of-major-russia-ukraine-prisoner-exchange/"
+        },
+        {
+          "publisher": "Associated Press (via WVIA)",
+          "label": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "url": "https://www.wvia.org/news/2026-12-16/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side"
+        },
+        {
+          "publisher": "Reuters (via Yahoo News)",
+          "label": "US envoys arrive in Belarus for second day of major prisoner swap",
+          "url": "https://www.yahoo.com/news/articles/us-envoys-arrive-belarus-second-085742366.html"
+        },
+        {
+          "publisher": "CBS News",
+          "label": "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+        },
+        {
+          "publisher": "CNN (via KRDO)",
+          "label": "Russia and Ukraine begin the biggest prisoner swap of the war",
+          "url": "https://krdo.com/news/national-world/cnn-world/2026/12/15/russia-and-ukraine-to-conduct-the-biggest-prisoner-swap-of-the-war/"
+        },
+        {
+          "publisher": "Meduza",
+          "label": "Russia and Ukraine each free 500 POWs in first stage of what could become war's largest prisoner swap",
+          "url": "https://meduza.io/en/feature/2026/12/15/russia-and-ukraine-each-free-500-pows-in-first-stage-of-what-could-become-war-s-largest-prisoner-swap"
+        }
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "slug": "ukraine-says-strikes-collapsed-part-of-kerch-bridge-cutting-road-link-to-crimea",
       "title": "Ukraine says strikes collapsed part of Kerch Bridge, cutting road link to Crimea",
       "subCategoryLabel": "Ukraine War",
@@ -8,7 +79,7 @@
       "author": "fiveboroughbulletin-staff",
       "date": "2026-11-18",
       "time": "08:15 ET",
-      "homePin": 3,
+      "hideFromHome": true,
       "featured": true,
       "image": "ukraine-says-strikes-collapsed-part-of-kerch-bridge-cutting-road-link-to-crimea.webp",
       "imageCaption": "The Kerch Bridge linking Russia to the Crimean Peninsula across the Kerch Strait",

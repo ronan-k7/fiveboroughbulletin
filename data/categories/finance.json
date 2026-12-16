@@ -1,5 +1,67 @@
 {
   "articles": [
+    {
+      "slug": "dow-drops-786-points-turns-negative-for-2026-ai-rate-worries",
+      "title": "Dow drops 786 points and turns negative for 2026 as AI and rate worries deepen",
+      "subCategoryLabel": "Markets",
+      "excerpt": "Wall Street fell for a second straight session Tuesday, with Nvidia hitting a new low and banks under pressure. A strong report from Oracle was not enough to stop the slide.",
+      "author": "fiveboroughbulletin-staff",
+      "date": "2026-12-16",
+      "time": "06:30 ET",
+      "homePin": 6,
+      "featured": true,
+      "image": "dow-drops-786-points-turns-negative-for-2026-ai-rate-worries.webp",
+      "imageCaption": "Traders work on the floor of the New York Stock Exchange during a broad market sell-off",
+      "imageAlt": "Traders work on the floor of the New York Stock Exchange during a broad market sell-off",
+      "keywords": [
+        "Dow drops 786 points",
+        "stock market December 2026",
+        "Nvidia stock low",
+        "S&P 500",
+        "AI stocks sell-off",
+        "Federal Reserve rate hikes",
+        "Oracle earnings"
+      ],
+      "content": [
+        "The Dow Jones Industrial Average sank 786.04 points, or 1.6%, to 47,713.51 on Tuesday, wiping out its gains for 2026 as doubts about artificial intelligence profits, stubborn inflation and higher interest rates hit Wall Street again. The S&P 500 fell 91.12 points, or 1.3%, to 6,893.46, and the Nasdaq composite lost 202.32 points, or 0.9%, to 23,106.43, the [Associated Press](https://tvnewscheck.com/business/article/dow-drops-786-nasdaq-falls-202-sp-500-loses-91/) reported.",
+        "The damage was wide. More than 80% of S&P 500 stocks closed lower, and all 11 of the index's sectors finished in the red, according to [UPI](https://upi.com/Top_News/US/2026/12/15/stock-market-dow-jones-AI/8891797373579). It was the second session in a row in which the major indexes gave up early gains. The Russell 2000 index of smaller companies dropped 1.3% to 2,585.55.",
+        "Nvidia, the chipmaker at the center of the AI boom, fell another 3.6% and has now lost half its market value since its October peak. Apple, Microsoft, Alphabet and Netflix each declined about 1.4% to 1.5%. There were a few bright spots: Micron Technology and Broadcom each edged up 0.5%.",
+        "Oracle was the standout, surging 9.9% after the cloud and database company beat sales and profit estimates and said it had brought some AI capacity online faster than expected. Cloudflare jumped 10.3% after announcing an $8.6 billion deal with a U.S.-based AI company that it did not name. Neither rally was enough to lift the wider market.",
+        "Banks were among the heaviest weights. Investors worry that high borrowing costs could push up defaults on existing loans and discourage new ones. JPMorgan Chase slipped 1.3% and Citigroup lost 1.9%. Retailers and travel companies also struggled as households spend more on necessities: Home Depot fell 2.7%, Target 2.6% and Expedia 4.9%.",
+        "Inflation remains the underlying problem. A report Tuesday showed wholesale prices cooled somewhat in November, helped by a steep fall in energy costs, but stayed hot. Brent crude settled 1.9% lower at $83.17 a barrel. In the bond market, the 10-year Treasury yield eased to 4.83% from 4.86%, and the two-year yield slipped to 4.68% from 4.72%.",
+        "The sell-off comes days after the Federal Reserve [raised its benchmark rate](/finance/fed-raises-rates-second-time-this-year-signals-two-more-hikes-2027-warsh). Wall Street expects several more increases in 2027, possibly starting in January. Higher rates also make it more expensive for companies to borrow to build AI infrastructure.",
+        "Chris Zaccarelli, chief investment officer at Northlight Asset Management, wrote that \"it's difficult to see what will turn things around before year-end.\" He added that getting past the rate increases could eventually revive the bull market.",
+        "Tuesday's close leaves the Dow down 0.7% for the year and the Nasdaq down 0.6%. The S&P 500, which set a record as recently as early October, is still up 0.7%, while the Russell 2000 is up 4.2%, [AP index figures](https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-tuesday-22582799.php) show.",
+        "Attention now turns to the November retail sales report due Wednesday, which economists expect to show flat spending. The European Central Bank and the Bank of England are then due to announce rate decisions on Thursday, [Saxo](https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026) noted."
+      ],
+      "relatedPicks": [
+        "fed-raises-rates-second-time-this-year-signals-two-more-hikes-2027-warsh",
+        "anthropic-prices-ipo-at-83-a-share-above-range-1-5-trillion-valuation-nasdaq-debut"
+      ],
+      "sources": [
+        {
+          "publisher": "Associated Press (via TVNewsCheck)",
+          "label": "Dow Drops 786, Nasdaq Falls 202, S&P 500 Loses 91",
+          "url": "https://tvnewscheck.com/business/article/dow-drops-786-nasdaq-falls-202-sp-500-loses-91/"
+        },
+        {
+          "publisher": "Associated Press (via The Telegraph, Alton)",
+          "label": "How major US stock indexes fared Tuesday 12/15/2026",
+          "url": "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-tuesday-22582799.php"
+        },
+        {
+          "publisher": "UPI",
+          "label": "Dow plunges nearly 800 points, erasing gains for 2026",
+          "url": "https://upi.com/Top_News/US/2026/12/15/stock-market-dow-jones-AI/8891797373579"
+        },
+        {
+          "publisher": "Saxo",
+          "label": "Market Quick Take - Asian tech stocks try to lift the mood - 16 December 2026",
+          "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
+        }
+      ],
+      "updated": "2026-12-16"
+    },
       {
         "slug": "fed-raises-rates-second-time-this-year-signals-two-more-hikes-2027-warsh",
         "title": "Fed raises rates to 4%-4.25% in a unanimous vote and signals at least two more hikes in 2027 as Wall Street ends flat",
@@ -268,7 +330,7 @@
         "date": "2026-11-19",
         "time": "07:00 ET",
         "commentCount": 0,
-        "homePin": 6,
+        "hideFromHome": true,
         "featured": true,
         "image": "anthropic-prices-ipo-at-83-a-share-above-range-1-5-trillion-valuation-nasdaq-debut.webp",
         "imageCaption": "The Nasdaq MarketSite tower in Times Square, where Anthropic shares begin trading Thursday under the ticker ANT",
