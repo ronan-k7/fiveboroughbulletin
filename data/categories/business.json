@@ -1,6 +1,85 @@
 {
   "articles": [
     {
+      "slug": "tsmc-confirms-22-6-billion-texas-fab-first-2-nanometer-chips-not-due-until-2031",
+      "title": "TSMC confirms $22.6 billion Texas fab, but its first 2-nanometer chips are not due until 2031",
+      "subCategoryLabel": "Semiconductors",
+      "excerpt": "The chipmaker's third U.S. manufacturing site in Brazos County is backed by more than $261 million in Texas grants, but tax approvals are unfinished and its own filing puts commercial output six years out.",
+      "author": "fiveboroughbulletin-staff",
+      "date": "2026-12-20",
+      "time": "09:00 ET",
+      "commentCount": 0,
+      "image": "tsmc-confirms-22-6-billion-texas-fab-first-2-nanometer-chips-not-due-until-2031.webp",
+      "imageCaption": "A TSMC semiconductor fabrication plant",
+      "imageAlt": "A TSMC semiconductor fabrication plant",
+      "keywords": [
+        "TSMC Texas fab",
+        "Brazos County",
+        "2-nanometer chips",
+        "Greg Abbott",
+        "C.C. Wei",
+        "Texas Semiconductor Innovation Fund",
+        "JETI tax incentive",
+        "College Station"
+      ],
+      "content": [
+        "Taiwan Semiconductor Manufacturing Co. said in a filing dated Dec. 17 that it will build and operate an advanced chip fab in Brazos County, Texas, at an estimated cost of about $22.6 billion, [according to its Form 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm). The plant will use TSMC's 2-nanometer technology and directly create more than 2,000 high-tech jobs, with tens of thousands more in construction and indirect work, the company said. It would be TSMC's third U.S. manufacturing site, after Phoenix, Arizona, and Camas, Washington. TSMC added that it has begun buying land in the county and has placed orders for customized equipment and long-lead facility parts.",
+        "Texas officials announced the project two days earlier. Gov. Greg Abbott said Dec. 15 that TSMC had chosen Brazos County, near College Station, for a campus that would create 2,099 jobs in its first phase, according to [his office](https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county). The state extended a $31.485 million Texas Enterprise Fund grant, plus a $30,000 bonus tied to hiring veterans, and a $230 million grant from the Texas Semiconductor Innovation Fund, more than $261 million in all, [KBTX](https://www.kbtx.com/2026/12/15/gov-abbott-announces-tsmc-has-selected-brazos-county-commissioners-approve-agreement-negotiate/) reported. Abbott said \"Made in Texas is a powerful global brand.\" TSMC Chairman and CEO C.C. Wei described the expansion as a direct response to structural demand from customers for advanced chips.",
+        "The timeline is long. A November application that TSMC's Arizona subsidiary filed with the Texas Comptroller under the state's JETI program projects construction starting in 2027, commercial operations in 2031 and full operations in 2032, [Tom's Hardware](https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031) reported. Taiwan has produced 2-nanometer chips in volume since the fourth quarter of 2025, and by 2031 TSMC's next node, A14, would have been in volume production for about three years, the outlet noted, so a Texas fab starting on 2 nanometers would sit at least a generation behind the company's leading edge. The filing describes the plant as making 2-nanometer or more advanced chips.",
+        "The application puts numbers on the build-out. Of the $22.6 billion, about $8.6 billion is for buildings and real property and $14.02 billion for tools, machinery and equipment, with equipment spending peaking at $9.05 billion in 2030, according to Tom's Hardware's reading of the filing. The site covers almost 3,232 acres across 86 parcels, and TSMC projects 2,099 direct jobs by 2030. In return it is seeking a school property-tax limit worth about $354.1 million. The Comptroller's office recommended approval but said it had not audited the company's projections, Tom's Hardware reported, and TSMC has told the state the tax limit is decisive for the investment.",
+        "Local approvals are unfinished. College Station school trustees approved a school-tax agreement and a reinvestment zone covering about 3,232 acres on Dec. 10, KBTX reported. Brazos County commissioners voted unanimously on Dec. 15 to let the county manager negotiate directly with TSMC, but they have not voted on the company's county tax abatement application, which County Judge Kyle Kacal said could come up at their last meeting in January after a 30-day notice. The governor's office said the project qualifies under the JETI program but stopped short of saying he had signed off. Some residents have objected to the location, the tax break and the lack of answers, KBTX reported, and a town hall earlier this month drew hundreds of opponents.",
+        "Texas A&M is claiming part of the credit. Robert Albritton, chairman of the university system's Board of Regents, told [KBTX](https://www.kbtx.com/2026/12/19/texas-am-regents-chairman-says-university-helped-draw-tsmc-brazos-county/) on Friday that A&M's research capabilities were a main reason TSMC chose the area. He added that he has discussed engineering talent with Elon Musk, whose Terafab chip project is under development in neighboring Grimes County, and that the university does not intend to hand Musk all of its engineers.",
+        "The project adds to a much larger U.S. push. TSMC's Arizona commitment stands at $265 billion, and the Texas investment comes on top of it, [eeNews Europe](https://www.eenewseurope.com/en/tsmc-texas-fab-confirmed) reported. TSMC raised its 2026 capital spending budget in July to a range of $60 billion to $64 billion, [EE Times](https://www.eetimes.com/tsmc-to-build-22-6b-fab-in-texas/) reported, citing demand from AI customers such as Nvidia, AMD and Apple. Texas is also home to Samsung's Taylor complex, which Samsung plans to expand to five fabs at a cost of up to $133 billion, according to [Electronics360](https://electronics360.globalspec.com/article/25334/why-texas-is-the-next-big-semiconductor-manufacturing-battleground).",
+        "The next markers are the governor's sign-off on the JETI agreement, the county's abatement vote and the start of construction in 2027. Tom's Hardware also noted a federal wrinkle: a 35 percent tax credit for qualifying fab property requires construction to begin by the end of this year, a cutoff a 2027 start would miss, though off-site work under binding contracts could still count. TSMC's statement says such off-site work has begun but does not mention the credit."
+      ],
+      "relatedPicks": [
+        "nvidia-hires-ex-prosecutor-lead-huang-probe-shares-slide",
+        "bayer-wins-final-approval-7-25-billion-roundup-settlement-appeals-could-slow-payouts"
+      ],
+      "sources": [
+        {
+          "publisher": "TSMC (SEC Form 6-K)",
+          "label": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
+        },
+        {
+          "publisher": "Office of the Texas Governor",
+          "label": "Governor Abbott Announces TSMC Expansion In Brazos County",
+          "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county"
+        },
+        {
+          "publisher": "KBTX",
+          "label": "Gov. Abbott announces TSMC has selected Brazos County; commissioners approve agreement to negotiate",
+          "url": "https://www.kbtx.com/2026/12/15/gov-abbott-announces-tsmc-has-selected-brazos-county-commissioners-approve-agreement-negotiate/"
+        },
+        {
+          "publisher": "KBTX",
+          "label": "Texas A&M regents chairman says university helped draw TSMC to Brazos County",
+          "url": "https://www.kbtx.com/2026/12/19/texas-am-regents-chairman-says-university-helped-draw-tsmc-brazos-county/"
+        },
+        {
+          "publisher": "Tom's Hardware",
+          "label": "TSMC's $22.6 billion Texas plan wouldn't make 2nm-or-better chips until 2031",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031"
+        },
+        {
+          "publisher": "eeNews Europe",
+          "label": "TSMC Texas fab confirmed with $22.6 billion investment",
+          "url": "https://www.eenewseurope.com/en/tsmc-texas-fab-confirmed"
+        },
+        {
+          "publisher": "EE Times",
+          "label": "TSMC to Build $22.6B Fab in Texas",
+          "url": "https://www.eetimes.com/tsmc-to-build-22-6b-fab-in-texas/"
+        },
+        {
+          "publisher": "Electronics360 (GlobalSpec)",
+          "label": "Why Texas is the next big semiconductor manufacturing battleground",
+          "url": "https://electronics360.globalspec.com/article/25334/why-texas-is-the-next-big-semiconductor-manufacturing-battleground"
+        }
+      ]
+    },
+    {
       "slug": "bayer-wins-final-approval-7-25-billion-roundup-settlement-appeals-could-slow-payouts",
       "title": "Bayer wins final approval of $7.25 billion Roundup settlement, but appeals could slow payouts",
       "subCategoryLabel": "Litigation",
