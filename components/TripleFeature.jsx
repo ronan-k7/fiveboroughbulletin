@@ -102,8 +102,6 @@ function CenterStory({ article }) {
           <time dateTime={article.date} className="font-semibold text-ink">
             {when}
           </time>
-          <span aria-hidden="true" className="text-hairline-dark/40">&middot;</span>
-          <span>{readingMinutes(article.content ? bodyPlainText(article.content) : "")} min read</span>
         </p>
         <Link
           href={href}
