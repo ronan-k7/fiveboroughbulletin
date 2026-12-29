@@ -1,6 +1,73 @@
 {
   "articles": [
     {
+      "slug": "nvidia-frontier-ai-model-company-rent-chips-jensen-huang",
+      "title": "Nvidia says it will be a frontier AI model company and will rent, not sell, some of its chips",
+      "subCategoryLabel": "Artificial Intelligence",
+      "excerpt": "CEO Jensen Huang has laid out a plan that would push the chipmaker deeper into AI software and keep it as the owner of some hardware, moves that could set it against its own customers.",
+      "author": "fiveboroughbulletin-staff",
+      "date": "2026-12-28",
+      "time": "16:00 ET",
+      "featured": true,
+      "image": "nvidia-frontier-ai-model-company-rent-chips-jensen-huang.webp",
+      "imageCaption": "Nvidia is widening its ambitions from AI chips to AI models and computing rentals",
+      "imageAlt": "Rows of AI server racks lit in a data center",
+      "keywords": [
+        "Nvidia frontier AI model company",
+        "Jensen Huang No Priors",
+        "Nemotron 4",
+        "Nvidia GPU rental",
+        "Vera Rubin",
+        "open AI models",
+        "chip smuggling",
+        "AI chip export controls"
+      ],
+      "content": [
+        "Nvidia, the company whose chips power much of the artificial intelligence boom, now says it intends to compete near the front of the race to build AI models too. \"Nvidia's gonna be a frontier AI model company,\" Chief Executive Jensen Huang said on the No Priors podcast, in an episode [released on Dec. 22](https://www.inquisitr.com/nvidia-frontier-ai-model-company-huang/). It was his first interview since Nvidia's board [reinstated him](/finance/nvidia-reinstates-jensen-huang-wall-street-best-day-since-april-2025), [TechSpot reported](https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html).",
+        "Huang argued that Nvidia already leads in several specialized areas. Its Cosmos models are built for physical AI, GR00T for humanoid robots, Alpamayo for self-driving vehicles and BioNeMo for biology. The exception is language, where the company's Nemotron family trails the best systems. Huang said he expects the next version, Nemotron 4, to bring Nvidia very close to the leading edge. Those are the company's own assessments rather than independent test results.",
+        "The plan does not depend on beating OpenAI, Anthropic, Google or xAI at general-purpose chatbots. Instead, Nvidia would train a strong open base model and let partners such as Mistral, Perplexity and Cognition adapt it for narrower jobs, where Huang believes a tuned system can outperform a larger general one. An early example arrived this month, when Mistral released preview versions of its Mistral 5 Nano and Flash models, which it pre-trained jointly with Nvidia's Nemotron team.",
+        "The business logic is straightforward. Few companies can afford to build a large language model from scratch, but many more can afford to customize one and run it on their own infrastructure, and that typically means buying more computing hardware. Huang also pointed to cybersecurity, arguing that defenders need large numbers of low-cost models to keep up with attackers, and named CrowdStrike, Palo Alto Networks and Cisco as partners.",
+        "Cost is central to that argument. Huang contends that open models should handle the vast majority of the security work companies need, because running large fleets of expensive proprietary systems is impractical. Extending the idea beyond the technology industry, podcast guest and investor Gavin Baker suggested that companies such as Walmart, ExxonMobil and Ford could tailor their own models if Nvidia shoulders the expense of training the foundation. Huang agreed, with the condition that the base model has to stay close to the best available.",
+        "The strategy carries a risk. Developers of closed, paid AI models could lose business to free alternatives, and some of those developers are among Nvidia's biggest customers. Large cloud companies are already designing their own accelerators, and a more direct rivalry could give them another reason to do so, [Tom's Hardware noted](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers). Nvidia's proposed $12.93 billion purchase of Hugging Face, a major hub for sharing AI models, has already drawn antitrust attention in the United States and Europe.",
+        "The second shift concerns how Nvidia delivers its hardware. Huang said that where there are questions about how chips might ultimately be used, Nvidia will keep ownership of them and effectively rent them out rather than sell them. The company will track some of that equipment for decades, through to disposal. It has hired former members of the U.S. intelligence community and plans to appoint a chief compliance officer whose team will report to the board.",
+        "Some details have surfaced in earlier reporting. Under terms Nvidia has [reportedly proposed](https://www.techspot.com/news/115037-nvidia-wants-rent-out-ai-gpus-5-hour.html) to cloud providers outside the United States for its newest Vera Rubin systems, Nvidia would take roughly the first $5 of each hour a graphics processor is rented. The provider would keep the next $3 or so, and the two would split anything above about $8. Those figures come from Bloomberg's reporting on a proposal and could change.",
+        "Huang has presented the rental model as both a safeguard and an opportunity, saying it could become one of the largest recurring revenue businesses in the world. It would also move risk onto Nvidia. Selling a server brings in money upfront, while owning it means living with the chance that demand falls or that the hardware loses value as newer chips arrive, a trade-off [analysts have flagged](https://www.khaleejtimes.com/business/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware).",
+        "Washington is the backdrop. Lawmakers have pressed for tighter controls to stop advanced American chips from being diverted to China, and a package of export-control measures passed Congress with overwhelming support. President Trump said on Sunday that he would not sign it, but it is still expected to become law without his signature.",
+        "What happens next will show how far the plan goes. The points to watch are when Nemotron 4 arrives and how it performs in outside testing, whether cloud providers accept Nvidia's rental terms, and how regulators treat the Hugging Face deal. If the company delivers, it would be selling the chips, shaping the models that run on them and, in some markets, renting out the computing power itself."
+      ],
+      "relatedPicks": [
+        "amd-posts-record-quarter-as-data-center-sales-nearly-double-and-guides-to-17-billion",
+        "fcc-clears-spacex-to-put-up-to-1-million-starmind-data-center-satellites-in-orbit-though-launching-them-is-a-far-bigger-test"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "label": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
+        },
+        {
+          "publisher": "TechSpot",
+          "label": "Nvidia's Jensen Huang says the company will be a \"frontier AI model company\"",
+          "url": "https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html"
+        },
+        {
+          "publisher": "Inquisitr",
+          "label": "Nvidia CEO says 'we are the frontier' in AI, except for language",
+          "url": "https://www.inquisitr.com/nvidia-frontier-ai-model-company-huang/"
+        },
+        {
+          "publisher": "TechSpot",
+          "label": "Nvidia wants to rent out AI GPUs for $5 per hour to curb chip smuggling to China",
+          "url": "https://www.techspot.com/news/115037-nvidia-wants-rent-out-ai-gpus-5-hour.html"
+        },
+        {
+          "publisher": "Khaleej Times",
+          "label": "Nvidia trades chip sales for rentals, taking on risks of aging hardware",
+          "url": "https://www.khaleejtimes.com/business/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware"
+        }
+      ]
+    },
+    {
       "slug": "apple-indefinitely-delays-siri-recap-and-live-rewind-its-apple-watch-ai-listening-features-amid-a-privacy-backlash-and-a-state-review",
       "title": "Apple indefinitely delays Siri Recap and Live Rewind, its Apple Watch AI listening features, amid a privacy backlash and a state review",
       "subCategoryLabel": "Wearables",
