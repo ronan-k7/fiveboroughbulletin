@@ -133,7 +133,7 @@ export default function HomePage() {
     ].map(keyOf)
   );
 
-  const pool = getLatestArticles(40, null, { home: true }).filter((a) => !reserved.has(keyOf(a)));
+  const pool = getLatestArticles(Infinity, null, { home: true }).filter((a) => !reserved.has(keyOf(a)));
   const pinned = pool.filter((a) => a.homePin).sort((a, b) => a.homePin - b.homePin);
   const top = pool.filter((a) => !a.homePin).slice(0, 7 - pinned.length);
   pinned.forEach((a) => top.splice(Math.min(a.homePin - 1, top.length), 0, a));
