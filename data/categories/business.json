@@ -1,6 +1,76 @@
 {
   "articles": [
     {
+      "slug": "samsung-sdi-buys-stellantis-starplus-energy-stake-812-million-kokomo-battery-plant",
+      "title": "Samsung SDI to buy Stellantis’ 49% stake in StarPlus Energy for $812 million, taking full control of Indiana battery venture",
+      "subCategoryLabel": "Autos & Energy",
+      "excerpt": "The deal hands the Korean battery maker sole ownership of the Kokomo operation as it shifts lines toward energy storage, while Stellantis steps back from a second North American battery venture this year.",
+      "author": "fiveboroughbulletin-staff",
+      "date": "2026-12-30",
+      "time": "08:00 ET",
+      "commentCount": 0,
+      "image": "samsung-sdi-buys-stellantis-starplus-energy-stake-812-million-kokomo-battery-plant.webp",
+      "imageCaption": "Battery cells on a manufacturing line, representing the StarPlus Energy venture in Kokomo, Indiana",
+      "imageAlt": "Battery cells moving along an automated manufacturing line",
+      "keywords": [
+        "Samsung SDI",
+        "Stellantis",
+        "StarPlus Energy",
+        "Kokomo battery plant",
+        "Antonio Filosa",
+        "energy storage systems",
+        "EV batteries",
+        "LFP batteries"
+      ],
+      "content": [
+        "Stellantis said on Wednesday it will sell its 49% stake in StarPlus Energy to its partner Samsung SDI, ending the automaker’s ownership in an Indiana battery venture the two companies set up in 2022. In [a joint announcement](https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi), they said Samsung SDI will become the sole owner of the business in Kokomo. The transaction still has to meet customary closing conditions and needs approval from the U.S. Department of Energy.",
+        "The release did not disclose a price. Samsung SDI is paying $811.93 million in cash, according to [SMM, citing Reuters](https://news.metal.com/newscontent/OPH6VBUFU4NBCOGHNMN5I4PUZ76XUEQV2HON46A-samsung-sdi-to-acquire-remaining-49-stake-in-starplus-energy). [Seoul Economic Daily](https://en.sedaily.com/business/2026/12/30/samsung-sdi-ends-stellantis-venture-takes-full-control-of) put the figure at about 1.0821 trillion won. The purchase lifts the Korean company’s holding from 51% to 100%.",
+        "Both sides presented the sale as a matter of fit. Their statement described the handover as part of a broader resolution of commercial and contractual matters, without saying what those matters are. It said the change gives Stellantis more financial and operational flexibility and lets Samsung SDI steer the venture’s future development on its own.",
+        "Stellantis Chief Executive Antonio Filosa called the agreement a strategic step for the company. He said it will keep investing in vehicles that match customer demand, spanning battery-electric cars, range-extended models, hybrids and efficient combustion engines. The two companies also said their partnership continues and that they will look at further work together on battery supply and technology.",
+        "For Samsung SDI, the appeal lies increasingly outside the car. President and CEO Joo Sun Choi said sole control will help the company optimize its U.S. manufacturing and make better use of existing production facilities. The announcement pointed to energy storage systems, the large batteries used to hold electricity for power grids and other users, as a growth market the venture can now pursue more freely.",
+        "That shift is already under way. The Kokomo operation began shipping stationary storage systems this month as growth in U.S. electric-vehicle demand slowed, SMM reported. The plant makes both nickel cobalt aluminum cells and, more recently, lithium iron phosphate cells for storage, according to [The EV Report](https://theevreport.com/stellantis-sells-starplus-energy-stake-samsung-sdi). Once the deal closes, StarPlus will be Samsung SDI’s second wholly owned battery manufacturing base in North America, after Synergy Cells.",
+        "The venture was conceived on a much larger scale. The Kokomo complex was originally planned as two plants with combined capacity of about 67 gigawatt-hours and more than $6.3 billion of investment, according to [Particle](https://particle.news/story/samsung-sdi-to-buy-stellantis-stake-in-starplus-energy), which also reported that some electric-vehicle cell lines have been converted to storage production. Particle said the deal is expected to close in June 2027, pending approvals.",
+        "The sale is also the latest sign of Stellantis narrowing its exposure to battery production. In February, it agreed to sell its 49% stake in NextStar Energy in Windsor, Ontario, to LG Energy Solution, The EV Report noted.",
+        "The Energy Department’s sign-off is the step to watch. The department finalized a loan of up to $7.54 billion in December 2024 to help StarPlus build two battery plants in Kokomo, [AI Stock Wire](https://aistockwire.com/blog/samsung-sdi-006400-stellantis-stla-starplus-indiana-battery-plant-december-2026) reported. Neither company’s announcement mentions the loan or says whether it is the reason federal approval is required."
+      ],
+      "relatedPicks": [
+        "imperial-brands-signals-support-30-billion-altria-japan-tobacco-bid-deadline-january-15",
+        "capital-one-to-buy-cars-com-993-million-auto-lending-push"
+      ],
+      "sources": [
+        {
+          "publisher": "Stellantis",
+          "label": "Stellantis Reaches Strategic Agreement to Sell StarPlus Energy Stake to Samsung SDI",
+          "url": "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi"
+        },
+        {
+          "publisher": "Seoul Economic Daily",
+          "label": "Samsung SDI Ends Stellantis Venture, Takes Full Control of U.S. Plant",
+          "url": "https://en.sedaily.com/business/2026/12/30/samsung-sdi-ends-stellantis-venture-takes-full-control-of"
+        },
+        {
+          "publisher": "SMM (citing Reuters)",
+          "label": "Samsung SDI to Acquire Remaining 49% Stake in StarPlus Energy",
+          "url": "https://news.metal.com/newscontent/OPH6VBUFU4NBCOGHNMN5I4PUZ76XUEQV2HON46A-samsung-sdi-to-acquire-remaining-49-stake-in-starplus-energy"
+        },
+        {
+          "publisher": "The EV Report",
+          "label": "Stellantis to Sell StarPlus Energy Stake to Samsung SDI",
+          "url": "https://theevreport.com/stellantis-sells-starplus-energy-stake-samsung-sdi"
+        },
+        {
+          "publisher": "Particle",
+          "label": "Samsung SDI to Buy Stellantis’ Stake in StarPlus Energy",
+          "url": "https://particle.news/story/samsung-sdi-to-buy-stellantis-stake-in-starplus-energy"
+        },
+        {
+          "publisher": "AI Stock Wire",
+          "label": "Samsung SDI is buying out Stellantis as their Indiana battery plant shifts to energy storage",
+          "url": "https://aistockwire.com/blog/samsung-sdi-006400-stellantis-stla-starplus-indiana-battery-plant-december-2026"
+        }
+      ]
+    },
+    {
       "slug": "imperial-brands-signals-support-30-billion-altria-japan-tobacco-bid-deadline-january-15",
       "title": "Imperial Brands signals it would back £30 billion Altria and Japan Tobacco bid, pushing deadline to Jan. 15",
       "subCategoryLabel": "Deals",

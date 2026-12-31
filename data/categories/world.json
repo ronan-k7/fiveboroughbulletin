@@ -1,6 +1,79 @@
 {
   "articles": [
     {
+      "slug": "trump-putin-call-new-ukraine-peace-talks-abu-dhabi-january-new-year-ceasefire",
+      "title": "Trump and Putin discuss new Ukraine peace talks in Abu Dhabi as New Year ceasefire and prisoner swap proceed",
+      "subCategoryLabel": "Ukraine War",
+      "excerpt": "The Kremlin says U.S. envoys are working toward another round of negotiations as early as January. Moscow also made clear it wants a comprehensive settlement, not a short truce.",
+      "author": "fiveboroughbulletin-staff",
+      "date": "2026-12-30",
+      "time": "16:00 ET",
+      "commentCount": 0,
+      "homePin": 1,
+      "featured": true,
+      "image": "trump-putin-call-new-ukraine-peace-talks-abu-dhabi-january-new-year-ceasefire.webp",
+      "imageCaption": "The Kremlin in Moscow. President Vladimir Putin spoke by phone with President Donald Trump on Wednesday",
+      "imageAlt": "The Kremlin walls and towers in Moscow in winter",
+      "keywords": [
+        "Trump Putin call",
+        "Ukraine peace talks",
+        "Abu Dhabi",
+        "New Year ceasefire",
+        "prisoner exchange",
+        "Yuri Ushakov",
+        "Steve Witkoff",
+        "Jared Kushner",
+        "Zelenskyy"
+      ],
+      "content": [
+        "President Donald Trump and Russian President Vladimir Putin spoke by phone on Wednesday, and the Kremlin said afterward that a new round of U.S.-coordinated peace talks between Russia and Ukraine could take place next month. Kremlin foreign policy aide Yuri Ushakov told reporters that U.S. envoys Steve Witkoff and Jared Kushner are working toward holding the talks in Abu Dhabi as early as January, [Reuters](https://www.usnews.com/news/world/articles/2026-12-30/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says) reported.",
+        "Trump disclosed the call first, on social media. Ushakov said it was held at Russia’s initiative, and [SBS News](https://news.sbs.co.kr/english/article.do?news_id=N1008917368) and other outlets reported that it lasted about 40 minutes and was the eighth conversation between the two leaders this year. Trump wrote that Putin wants to end the war and see peace.",
+        "The Russian account set clear limits on what Moscow is prepared to accept. Ushakov said Putin told Trump that Russia wants a comprehensive peace settlement with Ukraine rather than a short-term ceasefire. That position leaves a gap between the holiday pauses now in place and any lasting halt to the fighting.",
+        "A previous round of U.S.-brokered talks in Abu Dhabi in November produced no breakthrough on ending the war. The question of territory, one of the central issues, remains unresolved, [Meduza](https://meduza.io/en/news/2026/12/30/kremlin-announces-new-round-of-ukraine-peace-talks-in-january-after-putin-calls-trump) reported. That round did, however, yield an agreement to carry out the largest prisoner exchange of the conflict.",
+        "That exchange was a main subject of Wednesday’s call. Trump said that after an earlier release of 1,000 prisoners, a further 1,404, or 702 from each side, would be swapped before the New Year, according to [KATU](https://katu.com/news/nation-world/trump-speaks-with-putin-says-russia-ukraine-prisoner-swap-on-track-before-new-year). Ukrainian President Volodymyr Zelenskyy said the third stage took place on Wednesday, bringing home 350 Ukrainians, and stressed that the exchanges should continue.",
+        "The holiday arrangements date to an earlier Trump-Putin call on Dec. 11, after which Trump announced that Putin had agreed to pauses from Dec. 31 through Jan. 2 and from Jan. 6 through Jan. 8. Zelenskyy said he backed the proposal after speaking with Trump, [Al Jazeera](https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire) reported. The same diplomacy completed arrangements for the prisoner swap agreed in Abu Dhabi.",
+        "The leaders also addressed the New Year ceasefire, due to begin at one minute past midnight Moscow time on Thursday. It is one of a series of holiday pauses, with another planned around Orthodox Christmas in early January. [Axios](https://axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire) reported that Wednesday’s prisoner handover came hours after Russia and Ukraine struck each other with missiles. Both governments had also accused one another of violating the earlier Christmas truce.",
+        "Cuba came up as well. Ushakov said Putin passed on views from Cuban President Miguel Díaz-Canel, with whom he spoke on Tuesday, about how to prevent the standoff between Washington and Havana from escalating further, Reuters reported.",
+        "Ukraine had not commented on the Kremlin’s announcement of new talks when Meduza first reported it, and no date for a round has been set. The first tests will come quickly: whether the ceasefire holds over the holiday, whether the remaining prisoner releases are completed and whether all three governments confirm a meeting in Abu Dhabi."
+      ],
+      "relatedPicks": [
+        "russia-ukraine-free-500-prisoners-each-largest-swap-of-the-war",
+        "ukraine-says-strikes-collapsed-part-of-kerch-bridge-cutting-road-link-to-crimea"
+      ],
+      "sources": [
+        {
+          "publisher": "Reuters (via U.S. News)",
+          "label": "US Working on New Round of Russia-Ukraine Peace Talks in January, Kremlin Says",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-30/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says"
+        },
+        {
+          "publisher": "Meduza",
+          "label": "Kremlin announces new round of Ukraine peace talks in January after Putin calls Trump",
+          "url": "https://meduza.io/en/news/2026/12/30/kremlin-announces-new-round-of-ukraine-peace-talks-in-january-after-putin-calls-trump"
+        },
+        {
+          "publisher": "Axios",
+          "label": "Trump and Putin discuss final steps of fragile holiday truce",
+          "url": "https://axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire"
+        },
+        {
+          "publisher": "KATU (The National News Desk)",
+          "label": "Trump speaks with Putin, says Russia-Ukraine prisoner swap on track before New Year",
+          "url": "https://katu.com/news/nation-world/trump-speaks-with-putin-says-russia-ukraine-prisoner-swap-on-track-before-new-year"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "label": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+        },
+        {
+          "publisher": "SBS News",
+          "label": "Trump and Putin Hold Phone Call, Agree to Resume Ukraine Peace Talks in Abu Dhabi in January",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008917368"
+        }
+      ]
+    },
+    {
       "slug": "russia-ukraine-free-500-prisoners-each-largest-swap-of-the-war",
       "title": "Russia and Ukraine free 500 prisoners each as largest swap of the war gets under way",
       "subCategoryLabel": "Ukraine War",
@@ -8,7 +81,6 @@
       "author": "fiveboroughbulletin-staff",
       "date": "2026-12-16",
       "time": "05:00 ET",
-      "homePin": 3,
       "featured": true,
       "image": "russia-ukraine-free-500-prisoners-each-largest-swap-of-the-war.webp",
       "imageCaption": "Ukrainian prisoners of war wrapped in national flags after returning home in a prisoner exchange with Russia",
